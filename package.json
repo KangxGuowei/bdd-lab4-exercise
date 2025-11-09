@@ -1,0 +1,36 @@
+{
+  "name": "bdd-lab4-exercise",
+  "version": "1.0.0",
+  "description": "BDD Lab 4 Exercise - Database operations with Node.js",
+  "main": "index.js",
+  "scripts": {
+    "create": "node examples/crud/create.js",
+    "read": "node examples/crud/read.js",
+    "update": "node examples/crud/update.js",
+    "delete": "node examples/crud/delete.js",
+    "start": "npm run read && npm run create && npm run read && npm run update && npm run read && npm run delete & npm run read",
+    "dev": "nodemon index.js",
+    "test": "jest",
+    "test:watch": "jest --watch"
+  },
+  "keywords": [
+    "bdd",
+    "database",
+    "nodejs",
+    "crud",
+    "furniture"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "mysql2": "^3.15.3"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "nodemon": "^3.0.1"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
